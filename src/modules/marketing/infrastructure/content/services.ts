@@ -1,0 +1,73 @@
+import type { Service } from '../../domain/entities/Service';
+
+export const SERVICES: readonly Service[] = [
+  {
+    title: 'Consulta veterinaria',
+    body: 'Valoración integral, historia clínica unificada y plan de tratamiento personalizado. Es nuestro punto de partida con cada paciente.',
+    imageSrc: '/servicios/consulta-veterinaria.jpg',
+    imageAlt: 'Consulta veterinaria',
+    imageObjectPosition: '68% 32%',
+    tag: 'Servicio principal',
+    span: 8,
+    featured: true,
+  },
+  {
+    title: 'Urgencias & hospitalización',
+    body: 'Atención inmediata las 24 horas con unidad de monitoreo continuo.',
+    imageSrc: '/servicios/urgencias-hospitalizacion.jpeg',
+    imageAlt: 'Urgencias',
+    tag: '24/7',
+    span: 4,
+  },
+  {
+    title: 'Cirugía especializada',
+    body: 'Quirófano con monitoreo anestésico continuo. Tejidos blandos y ortopedia.',
+    imageSrc: '/servicios/cirugia-especializada.jpeg',
+    imageAlt: 'Cirugía',
+    span: 4,
+  },
+  {
+    title: 'Laparoscopia',
+    body: 'Incisiones de pocos milímetros, recuperación en horas en lugar de semanas.',
+    imageSrc: '/servicios/laparoscopia.jpeg',
+    imageAlt: 'Laparoscopia',
+    tag: 'Mínima invasión',
+    span: 4,
+  },
+  {
+    title: 'Diagnóstico por imagen',
+    body: 'Ecografía abdominal y radiología digital con lectura interna.',
+    imageSrc: '/servicios/ayudas-diagnosticas-ecografia.jpg',
+    imageAlt: 'Ecografía',
+    span: 4,
+  },
+  {
+    title: 'Laboratorio',
+    body: 'Hematología y química en sitio.',
+    imageSrc: '/servicios/laboratorio-interno.jpg',
+    imageAlt: 'Laboratorio',
+    span: 3,
+  },
+  {
+    title: 'Profilaxis dental',
+    body: 'Limpieza bajo anestesia segura.',
+    imageSrc: '/servicios/profilaxis-dental.jpeg',
+    imageAlt: 'Profilaxis dental',
+    span: 3,
+  },
+  {
+    title: 'Fisioterapia',
+    body: 'Rehabilitación y manejo del dolor.',
+    imageSrc: '/servicios/fisioterapia.jpg',
+    imageAlt: 'Fisioterapia',
+    span: 3,
+  },
+  {
+    title: 'Hotel felino',
+    body: 'Zona exclusiva, sin perros.',
+    imageSrc: '/servicios/hotel-para-gatos.jpg',
+    imageAlt: 'Hotel para gatos',
+    tag: 'Solo gatos',
+    span: 3,
+  },
+];
